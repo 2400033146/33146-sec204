@@ -1,0 +1,252 @@
+<!-- login.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Bike Rentals</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f5f5f5;
+        }
+        .login-container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 400px;
+            text-align: center;
+        }
+        .login-container input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .btn {
+            width: 100%;
+            padding: 12px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+<div class="login-container">
+    <h2>Login with Gmail</h2>
+    <form action="bike-selection.html" method="POST">
+        <input type="email" id="gmail" name="gmail" placeholder="Enter your Gmail" required>
+        <input type="text" id="password" name="password" placeholder="password" required>
+       
+        <br><br>
+        <button type="submit" class="btn">Login</button>
+    </form>
+</div>
+
+    
+
+</body>
+</html>
+<!-- bike-selection.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Your Bike</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+        }
+        .selection-container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 400px;
+            text-align: center;
+        }
+        h2 {
+            margin-bottom: 20px;
+        }
+        .bike-option {
+            margin: 10px 0;
+        }
+        .btn {
+            padding: 12px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+        }
+        .btn:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+<div class="selection-container">
+    <h2>Select Your Bike</h2>
+    <form action="document-submission.html" method="GET">
+        <div class="bike-option">
+            <input type="radio" id="duke" name="bike" value="Duke">
+            <label for="duke">Duke - ₹300/day</label>
+        </div>
+        <div class="bike-option">
+            <input type="radio" id="ktm" name="bike" value="KTM">
+            <label for="ktm">KTM - ₹350/day</label>
+        </div>
+        <div class="bike-option">
+            <input type="radio" id="rc200" name="bike" value="RC 200">
+            <label for="rc200">RC 200 - ₹320/day</label>
+        </div>
+        <div class="bike-option">
+            <input type="radio" id="royal-enfield" name="bike" value="Royal Enfield">
+            <label for="royal-enfield">Royal Enfield - ₹400/day</label>
+        </div>
+        <div class="bike-option">
+            <input type="radio" id="jawa" name="bike" value="Jawa">
+            <label for="jawa">Jawa - ₹350/day</label>
+        </div>
+        <div class="bike-option">
+            <input type="radio" id="pept-scooty" name="bike" value="Pept Scooty">
+            <label for="pept-scooty">Pept Scooty - ₹150/day</label>
+        </div>
+        <div class="bike-option">
+            <input type="radio" id="activa" name="bike" value="Activa Scooty">
+            <label for="activa">Activa Scooty - ₹180/day</label>
+        </div>
+        <button type="submit" class="btn">Next</button>
+    </form>
+</div>
+
+</body>
+</html>
+<!-- document-submission.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Documents</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+        }
+        .document-container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 400px;
+            text-align: center;
+        }
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+        .btn {
+            padding: 12px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+        }
+        .btn:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+<div class="document-container">
+    <h2>Submit Your Documents</h2>
+    <form action="payment.html" method="GET">
+        <input type="text" id="aadhar" name="aadhar" placeholder="Enter Aadhar Number" required>
+        <input type="text" id="license" name="license" placeholder="Enter Driving License Number" required>
+        <button type="submit" class="btn">Submit and Proceed</button>
+    </form>
+</div>
+
+</body>
+</html>
+<!-- payment.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+        }
+        .payment-container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 400px;
+            text-align: center;
+        }
+        .btn {
+            padding: 12px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+        }
+        .btn:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+<div class="payment-container">
+    <h2>Pay for Your Rental</h2>
+    <p>Amount: ₹<span id="amount">300</span>/day</p>
+    <button class="btn" onclick="alert('Payment Successful!')">Pay Now</button>
+</div>
+
+</body>
+</html>

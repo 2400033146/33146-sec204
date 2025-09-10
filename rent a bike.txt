@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bike Rental Service</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+        section {
+            display: none;
+            padding: 20px;
+        }
+        .active {
+            display: block;
+        }
+        .container {
+            max-width: 500px;
+            margin: 50px auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        .bike-option {
+            background-color: #e0e0e0;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            text-align: left;
+        }
+        .bike-option:hover {
+            background-color: #d1ffd6;
+        }
+        input[type="radio"] {
+            display: none;
+        }
+        .bike-option label {
+            display: flex;
+            align-items: center;
+            font-size: 16px;
+            font-weight: bold;
+        }
+        .bike-image {
+            width: 60px;
+            height: 60px;
+            border-radius: 8px;
+            margin-right: 10px;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 4px;
+            background-color: #4CAF50;
+            color: white;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Login Section -->
+        <section id="login" class="active">
+            <h2>Login with Gmail</h2>
+            <input type="email" id="gmail" placeholder="Enter your Gmail" required>
+            <input type="password" id="password" placeholder="Enter your Password" required>
+            <button onclick="nextSection('bike-selection')">Login</button>
+        </section>
+
+        <!-- Bike Selection Section -->
+        <section id="bike-selection">
+            <h2>Select Your Bike</h2>
+            <div class="bike-option">
+                <input type="radio" id="duke" name="bike" value="Duke">
+                <label for="duke">
+                    <img src="duke.jpg" alt="Duke" class="bike-image"> 🏍 Duke - ₹300/day
+                </label>
+            </div>
+            <div class="bike-option">
+                <input type="radio" id="ktm" name="bike" value="KTM">
+                <label for="ktm">
+                    <img src="ktm.jpg" alt="KTM" class="bike-image"> 🏍 KTM - ₹350/day
+                </label>
+            </div>
+            <div class="bike-option">
+                <input type="radio" id="rc200" name="bike" value="RC 200">
+                <label for="rc200">
+                    <img src="rc200.jpg" alt="RC 200" class="bike-image"> 🏍 RC 200 - ₹320/day
+                </label>
+            </div>
+            <div class="bike-option">
+                <input type="radio" id="royal-enfield" name="bike" value="Royal Enfield">
+                <label for="royal-enfield">
+                    <img src="royal-enfield.jpg" alt="Royal Enfield" class="bike-image"> 🏍 Royal Enfield - ₹400/day
+                </label>
+            </div>
+            <div class="bike-option">
+                <input type="radio" id="jawa" name="bike" value="Jawa">
+                <label for="jawa">
+                    <img src="jawa.jpg" alt="Jawa" class="bike-image"> 🏍 Jawa - ₹350/day
+                </label>
+            </div>
+            <div class="bike-option">
+                <input type="radio" id="pept-scooty" name="bike" value="Pept Scooty">
+                <label for="pept-scooty">
+                    <img src="pept-scooty.jpg" alt="Pept Scooty" class="bike-image"> 🛵 Pept Scooty - ₹150/day
+                </label>
+            </div>
+            <div class="bike-option">
+                <input type="radio" id="activa" name="bike" value="Activa Scooty">
+                <label for="activa">
+                    <img src="activa.jpg" alt="Activa Scooty" class="bike-image"> 🛵 Activa Scooty - ₹180/day
+                </label>
+            </div>
+            <button onclick="nextSection('document-submission')">Next</button>
+        </section>
+
+        <!-- Document Submission Section -->
+        <section id="document-submission">
+            <h2>Submit Your Documents</h2>
+            <input type="text" id="aadhar" placeholder="Enter Aadhar Number" required>
+            <input type="text" id="license" placeholder="Enter Driving License Number" required>
+            <button onclick="nextSection('mobile-number')">Next</button>
+        </section>
+
+        <!-- Mobile Number Section -->
+        <section id="mobile-number">
+            <h2>Enter Your Mobile Number</h2>
+            <input type="text" id="mobile" placeholder="Enter Mobile Number" required>
+            <button onclick="nextSection('payment')">Next</button>
+        </section>
+
+        <!-- Payment Section -->
+        <section id="payment">
+            <h2>Pay for Your Rental</h2>
+            <p>Amount: ₹<span id="amount">300</span>/day</p>
+            <button onclick="alert('Payment Successful!')">Pay Now</button>
+        </section>
+    </div>
+
+    <script>
+        function nextSection(sectionId) {
+            const sections = document.querySelectorAll('section');
+            sections.forEach(section => section.classList.remove('active'));
+            document.getElementById(sectionId).classList.add('active');
+        }
+    </script>
+</body>
+</html>
